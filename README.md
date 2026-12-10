@@ -4,7 +4,7 @@
 
 A full-stack platform for finding charging stations, reserving a charger,
 monitoring sessions, and managing provider networks, analytics, and billing.
-Built collaboratively for **NTUA ECE SaaS 2026 - Team 09**.
+Built collaboratively for **NTUA ECE SaaS I - II courses 2026**.
 
 ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
