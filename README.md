@@ -126,7 +126,7 @@ see the [development guide](docs/DEVELOPMENT.md) and
 
 ## Team and showcase credits
 
-This application is the collaborative work of **NTUA ECE SaaS 2026, Team 09**.
+This application is the collaborative work of **NTUA ECE SaaS courses 2026**.
 Original commit authorship is preserved in this repository's Git history.
 
 The application screenshots and architecture PDF were reused from teammate
